@@ -1,25 +1,29 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Poppins:wght@300;400;700&family=Raleway:wght@300;400;700&family=Roboto:wght@300;400;700&family=Varela+Round&display=swap');
 
 @media (max-width: 960px) {
   /* For a screen < 960px, this CSS will be read */
   .container {
-    width: 700px;
+    max-width: 800px; /* The widest it will ever get on your desktop */
+    width: 90%;       /* On mobile, it will take up 90% of the screen */
+    margin: 0 auto;
   }
 }
 
 @media (max-width: 720px) {
   /* For a screen < 720px, this CSS will be read */
   .container {
-    width: 500px;
+    max-width: 800px; /* The widest it will ever get on your desktop */
+    width: 90%;       /* On mobile, it will take up 90% of the screen */
+    margin: 0 auto;
   }
 }
 
 @media (max-width: 540px) {
   /* For a screen < 540px, this CSS will be read */
   .container {
-    width: 300px;
-  }
+  max-width: 800px; /* The widest it will ever get on your desktop */
+    width: 90%;       /* On mobile, it will take up 90% of the screen */
+    margin: 0 auto;  }
 }
 
 body { 
@@ -63,7 +67,6 @@ h1, h2 {
   color: #FFFFFF;
   font-family: 'Roboto', sans-serif;
   font-weight: 700;
-
 }
 
 .image-circle {
