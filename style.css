@@ -32,10 +32,10 @@ body {
 }
 
 hr {
-  border: none;                /* 1. Remove the default gray border */
-  height: 2px;                 /* 2. Set the thickness */
-  background-color: #C53131;   /* 3. Use your D&D Crimson color */
-  margin: 20px auto;           /* 5. Center it and add space top/bottom */
+  border: none;                /* Remove the default gray border */
+  height: 2px;                 /* Set the thickness */
+  background-color: #C53131;
+  margin: 20px auto;           /* Centers and adds space top/bottom */
 }
 
 .div-center {
@@ -95,13 +95,6 @@ ul {
   padding: 0;
 }
 
-/* .button:hover {
-  background-color: #E1B152;
-  color: #121212;
-  transform: translateY(-2px);
-  transition: all 0.3s ease;
-} */
-
 li a:hover {
   background-color: #E1B152;
   color: #121212;
@@ -114,32 +107,7 @@ li a:hover {
   background-color: #b02a2a;
   transform: translateY(-3px) scale(1.05); /* Lifts and grows slightly */
   letter-spacing: 1px; /* Spreads the letters out slightly */
-  box-shadow: 0 0 15px #E1B152; /* Gold glow instead of red */
-  color: #E1B152; /* Text turns gold */
+  box-shadow: 0 0 15px #E1B152; 
+  color: #E1B152; 
   transition: all 0.3s ease;
 }
-
-/* 🎨 CSS CHECKLIST: PROFILE PAGE 
-  --------------------------------------------------
-  🔄 TIP: Use Cmd + Shift + R to hard refresh and see changes!
-
-  1. BODY SETUP
-     - background-color: (Use Coolors/Color Hunt for inspiration)
-     - font-family: 'Open Sans' (Standard) or similar
-     - color: (Check contrast with WebAIM)
-     - font-size & line-height: (Keep it readable)
-
-  2. HEADERS (h1, h2, h3)
-     - font-family: 'Poppins', 'Raleway', or 'Roboto'
-     - color: Harmonious with body
-     - font-size: Keep it elegant (smaller is often better!)
-
-  3. LINKS (a)
-     - color & text-decoration: (Style them to stand out)
-     - a:hover: Add a hover effect
-     - MOTION: Wrap transitions in @media (prefers-reduced-motion: no-preference)
-
-  4. GOOGLE FONTS IMPORT
-     - Add @import at the very top of this file!
-  --------------------------------------------------
-*/
